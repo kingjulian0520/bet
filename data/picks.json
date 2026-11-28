@@ -108,32 +108,6 @@
     },
     {
       "sport": "CFB",
-      "matchup": "Navy at Charlotte",
-      "date": "2026-11-28",
-      "start_time": "2026-11-28T17:00:00Z",
-      "favorite": "Navy",
-      "estimated_probability": {
-        "Navy": 84,
-        "Charlotte": 16
-      },
-      "confidence_label": "Strong lean",
-      "recommended_units": 1.75,
-      "actual_multiplier": 1.12,
-      "reasoning": [
-        "Navy is a 14.5-16.5 point road favorite at about -850 to -889 (Charlotte +575 to +587), and Kalshi has Navy at about 87%; I used 84% because I found no injury report and Navy is only 4-6.",
-        "Charlotte is 1-10 and has lost its last nine home games and allows about 185 rushing yards a game, which suits Navy's rushing attack. One handicapper takes Charlotte to cover on its home ATS record.",
-        "Kickoff 12:00 pm ET on ESPN+ (17:00Z), 11:00 am CT on Nov 28; one listing showed 12:00 AM, which looks like a formatting error. The multiplier uses the -889 price."
-      ],
-      "sources": [
-        "https://bangthebook.com/navy-midshipmen-vs-charlotte-49ers-prediction-2026-11-28/",
-        "https://sports.betmgm.com/en/blog/college-football/navy-charlotte-prediction-odds-player-prop-bets-picks-ncaaf-week-13-jaa/",
-        "https://americanconference.co/scores/2026-11-28-navy-charlotte",
-        "https://probsee.com/predictions/event/kalshi/kxncaafgame-26nov28navychar",
-        "https://pickdawgz.com/college-football-picks/navy-vs-charlotte-prediction-11-28-2026-todays-college-football-picks/"
-      ]
-    },
-    {
-      "sport": "CFB",
       "matchup": "Tennessee at Vanderbilt",
       "date": "2026-11-28",
       "start_time": "2026-11-29T00:00:00Z",
@@ -160,62 +134,6 @@
     }
   ],
   "settled": [
-    {
-      "sport": "CFB",
-      "matchup": "Ball State at Ohio",
-      "date": "2026-11-17",
-      "start_time": "2026-11-18T00:00:00Z",
-      "favorite": "Ohio",
-      "estimated_probability": {
-        "Ohio": 78,
-        "Ball State": 22
-      },
-      "confidence_label": "Strong lean",
-      "recommended_units": 1.5,
-      "actual_multiplier": 1.25,
-      "reasoning": [
-        "Ohio (7-3, 5-1 MAC) hosts Ball State (3-7, 2-4 MAC) at Peden Stadium; Ohio is favored by roughly 9.5-11.5 with a moneyline between about -355 and -450, roughly 78-82% no-vig.",
-        "Most previews pick Ohio (ATS.io 31-20, TheRx 31-14), though Bang the Book takes Ball State outright, and I found no confirmed injury details, so I shaded to 78%.",
-        "Kickoff is 7:00 pm ET (00:00Z Nov 18), which is 6:00 pm CT on Nov 17."
-      ],
-      "sources": [
-        "https://www.bleachernation.com/picks/2026/11/15/ohio-vs-ball-state-prediction-picks-live-odds-and-moneyline-november-17-2026/",
-        "https://ats.io/college-football/ball-state-vs-ohio-prediction-november-17-2026/",
-        "https://www.therx.com/college-football/ball-state-ohio-prediction-november-17-2026/55534/",
-        "https://www.sportsline.com/insiders/ohio-vs-ball-state-odds-2026-college-football-picks-week-12-tuesday-maction-predictions-from-proven-model/"
-      ],
-      "winner": "Ohio",
-      "final_score": "Ohio 35, Ball State 28",
-      "settled_at": "2026-11-18T14:18:41Z"
-    },
-    {
-      "sport": "NBA",
-      "matchup": "Charlotte Hornets at Los Angeles Lakers",
-      "date": "2026-11-17",
-      "start_time": "2026-11-18T04:00:00Z",
-      "favorite": "Los Angeles Lakers",
-      "estimated_probability": {
-        "Los Angeles Lakers": 82,
-        "Charlotte Hornets": 18
-      },
-      "confidence_label": "Strong lean",
-      "recommended_units": 1.75,
-      "actual_multiplier": 1.21,
-      "reasoning": [
-        "Lakers (12-2, eight straight wins) host the Hornets (4-9) at Crypto.com Arena; moneylines range from -381 (DraftKings) to -578 (Bang the Book) and Polymarket has LA near 79%, so I used 82%.",
-        "Charlotte is without Kon Knueppel, Dennis Schroder, Moussa Diabate and Grant Williams. The Lakers are missing Austin Reaves (heel) and Walker Kessler, with Collin Sexton a game-time decision, so there is real injury risk on the Lakers side.",
-        "Tip is 11:00 pm ET (04:00Z Nov 18), which is 10:00 pm CT on Nov 17."
-      ],
-      "sources": [
-        "https://www.nbcsports.com/nba/news/hornets-vs-lakers-predictions-odds-recent-stats-trends-and-best-bets-for-november-17",
-        "https://sports.yahoo.com/articles/hornets-vs-lakers-predictions-odds-032017401.html",
-        "https://bangthebook.com/charlotte-hornets-vs-los-angeles-lakers-prediction-2026-11-17/",
-        "https://polymarket.com/sports/nba/nba-cha-lal-2026-11-17"
-      ],
-      "winner": "Los Angeles Lakers",
-      "final_score": "Los Angeles Lakers 118, Charlotte Hornets 114 (OT)",
-      "settled_at": "2026-11-18T14:18:41Z"
-    },
     {
       "sport": "NBA",
       "matchup": "Milwaukee Bucks at Miami Heat",
@@ -726,6 +644,35 @@
       "winner": "Denver Nuggets",
       "final_score": "Denver Nuggets 120-107 Utah Jazz",
       "settled_at": "2026-11-28T14:17:18Z"
+    },
+    {
+      "sport": "CFB",
+      "matchup": "Navy at Charlotte",
+      "date": "2026-11-28",
+      "start_time": "2026-11-28T17:00:00Z",
+      "favorite": "Navy",
+      "estimated_probability": {
+        "Navy": 84,
+        "Charlotte": 16
+      },
+      "confidence_label": "Strong lean",
+      "recommended_units": 1.75,
+      "actual_multiplier": 1.12,
+      "reasoning": [
+        "Navy is a 14.5-16.5 point road favorite at about -850 to -889 (Charlotte +575 to +587), and Kalshi has Navy at about 87%; I used 84% because I found no injury report and Navy is only 4-6.",
+        "Charlotte is 1-10 and has lost its last nine home games and allows about 185 rushing yards a game, which suits Navy's rushing attack. One handicapper takes Charlotte to cover on its home ATS record.",
+        "Kickoff 12:00 pm ET on ESPN+ (17:00Z), 11:00 am CT on Nov 28; one listing showed 12:00 AM, which looks like a formatting error. The multiplier uses the -889 price."
+      ],
+      "sources": [
+        "https://bangthebook.com/navy-midshipmen-vs-charlotte-49ers-prediction-2026-11-28/",
+        "https://sports.betmgm.com/en/blog/college-football/navy-charlotte-prediction-odds-player-prop-bets-picks-ncaaf-week-13-jaa/",
+        "https://americanconference.co/scores/2026-11-28-navy-charlotte",
+        "https://probsee.com/predictions/event/kalshi/kxncaafgame-26nov28navychar",
+        "https://pickdawgz.com/college-football-picks/navy-vs-charlotte-prediction-11-28-2026-todays-college-football-picks/"
+      ],
+      "winner": "Navy",
+      "final_score": "Navy 28-26 Charlotte",
+      "settled_at": "2026-11-28T22:16:59Z"
     }
   ],
   "prizepicks": []
