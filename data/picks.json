@@ -1,63 +1,8 @@
 {
   "generated_at": "2026-10-05T21:00:00Z",
   "window_note": "Rolling feed of deeply-researched picks (moneylines, totals, spreads, player/match props, and parlays) across the full confidence spectrum, refreshed hourly but only updated when something genuinely changed. Confidence tracks the specificity of the evidence. Only games that haven't started yet are included. Nothing here is ever a guaranteed outcome, however lopsided it looks.",
-  "picks": [
-    {
-      "sport": "CFB",
-      "matchup": "Auburn at Alabama",
-      "date": "2026-11-28",
-      "start_time": "2026-11-29T00:30:00Z",
-      "favorite": "Alabama",
-      "estimated_probability": {
-        "Alabama": 81,
-        "Auburn": 19
-      },
-      "confidence_label": "Strong lean",
-      "recommended_units": 1.75,
-      "actual_multiplier": 1.13,
-      "reasoning": [
-        "Alabama is a 14.5-16.5 point home favorite with moneylines of -750/+525 to -750/+530, and Covers shows 84%. I used 81% because it's the Iron Bowl and the injury reports are messy.",
-        "Alabama is 9-2 (6-2 SEC), ranked No. 6 and chasing a playoff bye; Auburn is 7-4 (4-4). Alabama QB Keelon Russell rested an ankle after a 47-0 win and coach DeBoer says he is in a good place; several Alabama defenders are out or questionable. Predictions run from 34-13 Alabama to one capper's 31-28.",
-        "Kickoff 7:30 pm ET on ABC (00:30Z Nov 29), 6:30 pm CT on Nov 28."
-      ],
-      "sources": [
-        "https://www.cbssports.com/college-football/news/alabama-auburn-prediction-pick-iron-bowl-2026-odds-spread-where-to-watch/",
-        "https://www.si.com/betting/auburn-vs-alabama-prediction-odds-and-key-players-to-watch-for-iron-bowl-in-college-football-week-13-2026",
-        "https://www.covers.com/ncaaf/auburn-vs-alabama-prediction-picks-odds-early-leans-week-13-2026",
-        "https://bamahammer.com/alabama-vs-auburn-how-to-watch-odds-injuries-more-for-91st-iron-bowl",
-        "https://picksandparlays.net/free-picks/ncaaf/auburn-vs-alabama-picks-and-predictions-for-saturday-november-28-2026"
-      ]
-    }
-  ],
+  "picks": [],
   "settled": [
-    {
-      "sport": "NBA",
-      "matchup": "Milwaukee Bucks at Miami Heat",
-      "date": "2026-11-18",
-      "start_time": "2026-11-19T00:00:00Z",
-      "favorite": "Miami Heat",
-      "estimated_probability": {
-        "Miami Heat": 85,
-        "Milwaukee Bucks": 15
-      },
-      "confidence_label": "Heavy favorite",
-      "recommended_units": 2,
-      "actual_multiplier": 1.13,
-      "reasoning": [
-        "Miami (8-6) hosts Milwaukee (1-13, still seeking its first road win) at Kaseya Center; the Heat are about a 12.5-point favorite with a moneyline near -750 to -770 (roughly 87% no-vig), while prediction markets put Miami near 83%, so I used 85%.",
-        "Miami has Bam Adebayo (hip), Nikola Jovic (illness) and another player listed day-to-day, and Milwaukee is missing only Ousmane Dieng (finger). Sources disagree on streaks, and Fox Sports' page for this game is internally inconsistent, so I discounted it.",
-        "Tip is 7:00 pm ET (00:00Z Nov 19), which is 6:00 pm CT on Nov 18."
-      ],
-      "sources": [
-        "https://bangthebook.com/milwaukee-bucks-vs-miami-heat-prediction-2026-11-18/",
-        "https://ats.io/nba/bucks-vs-heat-prediction-giannis-reunion-november-18-2026/",
-        "https://og.com/learn/bucks-at-heat-11-18-26-prediction",
-        "https://www.bettingnews.com/nba/matchup/2026-11-18-milwaukee_bucks-miami_heat-n-1/"
-      ],
-      "winner": "Miami Heat",
-      "final_score": "Miami Heat 137, Milwaukee Bucks 130",
-      "settled_at": "2026-11-19T04:06:24Z"
-    },
     {
       "sport": "NBA",
       "matchup": "New Orleans Pelicans at Oklahoma City Thunder",
@@ -685,6 +630,35 @@
       "winner": "Tennessee",
       "final_score": "Tennessee 26-12 Vanderbilt",
       "settled_at": "2026-11-29T04:06:15Z"
+    },
+    {
+      "sport": "CFB",
+      "matchup": "Auburn at Alabama",
+      "date": "2026-11-28",
+      "start_time": "2026-11-29T00:30:00Z",
+      "favorite": "Alabama",
+      "estimated_probability": {
+        "Alabama": 81,
+        "Auburn": 19
+      },
+      "confidence_label": "Strong lean",
+      "recommended_units": 1.75,
+      "actual_multiplier": 1.13,
+      "reasoning": [
+        "Alabama is a 14.5-16.5 point home favorite with moneylines of -750/+525 to -750/+530, and Covers shows 84%. I used 81% because it's the Iron Bowl and the injury reports are messy.",
+        "Alabama is 9-2 (6-2 SEC), ranked No. 6 and chasing a playoff bye; Auburn is 7-4 (4-4). Alabama QB Keelon Russell rested an ankle after a 47-0 win and coach DeBoer says he is in a good place; several Alabama defenders are out or questionable. Predictions run from 34-13 Alabama to one capper's 31-28.",
+        "Kickoff 7:30 pm ET on ABC (00:30Z Nov 29), 6:30 pm CT on Nov 28."
+      ],
+      "sources": [
+        "https://www.cbssports.com/college-football/news/alabama-auburn-prediction-pick-iron-bowl-2026-odds-spread-where-to-watch/",
+        "https://www.si.com/betting/auburn-vs-alabama-prediction-odds-and-key-players-to-watch-for-iron-bowl-in-college-football-week-13-2026",
+        "https://www.covers.com/ncaaf/auburn-vs-alabama-prediction-picks-odds-early-leans-week-13-2026",
+        "https://bamahammer.com/alabama-vs-auburn-how-to-watch-odds-injuries-more-for-91st-iron-bowl",
+        "https://picksandparlays.net/free-picks/ncaaf/auburn-vs-alabama-picks-and-predictions-for-saturday-november-28-2026"
+      ],
+      "winner": "Auburn",
+      "final_score": "Auburn 30-23 Alabama",
+      "settled_at": "2026-11-29T14:17:12Z"
     }
   ],
   "prizepicks": []
