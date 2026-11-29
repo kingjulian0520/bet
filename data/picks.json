@@ -27,58 +27,6 @@
         "https://bamahammer.com/alabama-vs-auburn-how-to-watch-odds-injuries-more-for-91st-iron-bowl",
         "https://picksandparlays.net/free-picks/ncaaf/auburn-vs-alabama-picks-and-predictions-for-saturday-november-28-2026"
       ]
-    },
-    {
-      "sport": "CFB",
-      "matchup": "Purdue at Indiana",
-      "date": "2026-11-28",
-      "start_time": "2026-11-29T00:00:00Z",
-      "favorite": "Indiana",
-      "estimated_probability": {
-        "Indiana": 93,
-        "Purdue": 7
-      },
-      "confidence_label": "Heavy favorite",
-      "recommended_units": 2.5,
-      "actual_multiplier": 1.05,
-      "reasoning": [
-        "Indiana is a 22.5-23.5 point home favorite at about -2100 (Purdue +1100) on DraftKings, with a betting-data model at 93%; I used 93%.",
-        "Indiana is 9-2 and ranked No. 14; Purdue is 3-8 and has lost five straight, and Indiana won the last two Old Oaken Bucket games by a combined 112-3. Indiana QB Josh Hoover has a throwing-shoulder injury, CB A.J. Harris is out and guard Joe Brunner is out for the season; Predictem projects 30-10 Indiana.",
-        "Kickoff 7:00 pm ET on FS1 (00:00Z Nov 29), 6:00 pm CT on Nov 28; one item listed Nov 30, but most sources agree on Saturday."
-      ],
-      "sources": [
-        "https://www.idsnews.com/article/2026/11/indiana-football-purdue-old-oaken-bucket-battle",
-        "https://bvmsports.com/2026/11/24/indiana-vs-purdue-old-oaken-bucket-qb-questions-and-injuries/",
-        "https://www.predictem.com/college-football/purdue-vs-indiana-prediction-old-oaken-bucket-odds-and-pick/",
-        "https://covers.com/ncaaf/top-25-predictions-week-13-2026",
-        "https://www.fanduel.com/research/indiana-vs-purdue-college-football-odds-picks-best-bets-for-11-28-2026"
-      ]
-    },
-    {
-      "sport": "CFB",
-      "matchup": "Tennessee at Vanderbilt",
-      "date": "2026-11-28",
-      "start_time": "2026-11-29T00:00:00Z",
-      "favorite": "Tennessee",
-      "estimated_probability": {
-        "Tennessee": 78,
-        "Vanderbilt": 22
-      },
-      "confidence_label": "Strong lean",
-      "recommended_units": 1.5,
-      "actual_multiplier": 1.17,
-      "reasoning": [
-        "Tennessee is a 13.5-point road favorite at about -545 to -581 (Vanderbilt +430 to +525), roughly 81% after removing the margin, and one model gives Vanderbilt 19%. I used 78% because RB DeSean Bishop (the SEC's leading rusher) left the LSU game hurt and his status is unconfirmed.",
-        "Tennessee is No. 5 and one win from the playoff; Vanderbilt is hunting an upset to close the season. Projected scores run 26-17 to 29-17 Tennessee.",
-        "Kickoff 7:00 pm ET on ESPN (00:00Z Nov 29), 6:00 pm CT on Nov 28; one report says 6 pm ET, so the time is not fully confirmed."
-      ],
-      "sources": [
-        "https://www.fanduel.com/research/tennessee-vs-vanderbilt-college-football-odds-picks-best-bets-for-11-28-2026",
-        "https://www.rockytopinsider.com/2026/11/23/tennessee-vs-vanderbilt-prediction-odds-best-bets-2026/",
-        "https://www.rockytopinsider.com/2026/11/24/tennessee-vanderbilt-early-look-odds-kalshi-polymarket-regular-season-finale/",
-        "https://www.bleachernation.com/picks/2026/11/25/tennessee-vs-vanderbilt-prediction-odds-picks-best-bets-november-28-2026/",
-        "https://www.cappertek.com/article.asp?a=tennessee-vs-vanderbilt-betting-odds-free-picks-and-predictions-11-28-2026-425065"
-      ]
     }
   ],
   "settled": [
@@ -679,6 +627,64 @@
       "winner": "BYU",
       "final_score": "BYU 42-10 Cincinnati",
       "settled_at": "2026-11-29T00:16:44Z"
+    },
+    {
+      "sport": "CFB",
+      "matchup": "Purdue at Indiana",
+      "date": "2026-11-28",
+      "start_time": "2026-11-29T00:00:00Z",
+      "favorite": "Indiana",
+      "estimated_probability": {
+        "Indiana": 93,
+        "Purdue": 7
+      },
+      "confidence_label": "Heavy favorite",
+      "recommended_units": 2.5,
+      "actual_multiplier": 1.05,
+      "reasoning": [
+        "Indiana is a 22.5-23.5 point home favorite at about -2100 (Purdue +1100) on DraftKings, with a betting-data model at 93%; I used 93%.",
+        "Indiana is 9-2 and ranked No. 14; Purdue is 3-8 and has lost five straight, and Indiana won the last two Old Oaken Bucket games by a combined 112-3. Indiana QB Josh Hoover has a throwing-shoulder injury, CB A.J. Harris is out and guard Joe Brunner is out for the season; Predictem projects 30-10 Indiana.",
+        "Kickoff 7:00 pm ET on FS1 (00:00Z Nov 29), 6:00 pm CT on Nov 28; one item listed Nov 30, but most sources agree on Saturday."
+      ],
+      "sources": [
+        "https://www.idsnews.com/article/2026/11/indiana-football-purdue-old-oaken-bucket-battle",
+        "https://bvmsports.com/2026/11/24/indiana-vs-purdue-old-oaken-bucket-qb-questions-and-injuries/",
+        "https://www.predictem.com/college-football/purdue-vs-indiana-prediction-old-oaken-bucket-odds-and-pick/",
+        "https://covers.com/ncaaf/top-25-predictions-week-13-2026",
+        "https://www.fanduel.com/research/indiana-vs-purdue-college-football-odds-picks-best-bets-for-11-28-2026"
+      ],
+      "winner": "Indiana",
+      "final_score": "Indiana 41-14 Purdue",
+      "settled_at": "2026-11-29T04:06:15Z"
+    },
+    {
+      "sport": "CFB",
+      "matchup": "Tennessee at Vanderbilt",
+      "date": "2026-11-28",
+      "start_time": "2026-11-29T00:00:00Z",
+      "favorite": "Tennessee",
+      "estimated_probability": {
+        "Tennessee": 78,
+        "Vanderbilt": 22
+      },
+      "confidence_label": "Strong lean",
+      "recommended_units": 1.5,
+      "actual_multiplier": 1.17,
+      "reasoning": [
+        "Tennessee is a 13.5-point road favorite at about -545 to -581 (Vanderbilt +430 to +525), roughly 81% after removing the margin, and one model gives Vanderbilt 19%. I used 78% because RB DeSean Bishop (the SEC's leading rusher) left the LSU game hurt and his status is unconfirmed.",
+        "Tennessee is No. 5 and one win from the playoff; Vanderbilt is hunting an upset to close the season. Projected scores run 26-17 to 29-17 Tennessee.",
+        "Kickoff 7:00 pm ET on ESPN (00:00Z Nov 29), 6:00 pm CT on Nov 28; one report says 6 pm ET, so the time is not fully confirmed."
+      ],
+      "sources": [
+        "https://www.fanduel.com/research/tennessee-vs-vanderbilt-college-football-odds-picks-best-bets-for-11-28-2026",
+        "https://www.rockytopinsider.com/2026/11/23/tennessee-vs-vanderbilt-prediction-odds-best-bets-2026/",
+        "https://www.rockytopinsider.com/2026/11/24/tennessee-vanderbilt-early-look-odds-kalshi-polymarket-regular-season-finale/",
+        "https://www.bleachernation.com/picks/2026/11/25/tennessee-vs-vanderbilt-prediction-odds-picks-best-bets-november-28-2026/",
+        "https://www.cappertek.com/article.asp?a=tennessee-vs-vanderbilt-betting-odds-free-picks-and-predictions-11-28-2026-425065"
+      ],
+      "winner": "Tennessee",
+      "final_score": "Tennessee 26-12 Vanderbilt",
+      "settled_at": "2026-11-29T04:06:15Z"
     }
   ],
   "prizepicks": []
